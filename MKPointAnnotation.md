@@ -118,27 +118,27 @@ The full code for this project is listed below.
 
 ###Implementation Code
 
-#import "ViewController.h"
+    #import "ViewController.h"
 
-@interface ViewController ()
+    @interface ViewController ()
 
-@end
+    @end
 
-@implementation ViewController
+    @implementation ViewController
 
-- (void)viewDidLoad
-{
-    [super viewDidLoad];
-    self.mapView.delegate = self;
-    self.mapView.mapType = MKMapTypeStandard;
-    self.mapView.showsUserLocation = YES;
+    - (void)viewDidLoad
+    {
+        [super viewDidLoad];
+        self.mapView.delegate = self;
+        self.mapView.mapType = MKMapTypeStandard;
+        self.mapView.showsUserLocation = YES;
 
-    MKPointAnnotation *myAnnotation = [[MKPointAnnotation alloc] init];
-    myAnnotation.coordinate = CLLocationCoordinate2DMake(51.49795, -0.174056);
-    myAnnotation.title = @"Matthews Pizza";
-    myAnnotation.subtitle = @"Best Pizza in Town";
-    [self.mapView addAnnotation:myAnnotation];
-}
+        MKPointAnnotation *myAnnotation = [[MKPointAnnotation alloc] init];
+        myAnnotation.coordinate = CLLocationCoordinate2DMake(51.49795, -0.174056);
+        myAnnotation.title = @"Matthews Pizza";
+        myAnnotation.subtitle = @"Best Pizza in Town";
+        [self.mapView addAnnotation:myAnnotation];
+    }
 
 #pragma mark Delegate Methods
 
